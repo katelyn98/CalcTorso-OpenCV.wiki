@@ -27,7 +27,7 @@ The reason that we are calling `cap.read()` in a while loop is to allow for live
 
 The resulting output mayu look like the following:
 
-![regular img](https://github.com/pittxprojects/CV/blob/master/images/regular.PNG)
+![regular img](https://github.com/katelyn98/MachineLearning-ComputerVision/blob/master/PythonML/regular.PNG)
 
 ***
 
@@ -54,7 +54,7 @@ __, thresh2 = cv.threshold(maskGreen, 140, 255, cv.THRESH_BINARY)
 Using `cvtColor()` will modify the video stream inputted to change the color space from RGB to HSV. Refer to [Reference link] for more about HSV and how to determine the parameters. 
 
 If you were to do `cv.imshow("HSV", hsv)` then your outputted frame should look like this: 
-![HSV img](https://github.com/pittxprojects/CV/blob/master/images/hsv.PNG)
+![HSV img](https://github.com/katelyn98/MachineLearning-ComputerVision/blob/master/PythonML/hsv.PNG)
 
 After switching the color space to HSV, a defined range of values need to be identified for the color of the object that you will be searching for in the image. To do this, you create a lower and upper HSV value for the color of the object you are detecting. 
 ```
@@ -72,4 +72,4 @@ maskYellow = cv.inRange(hsv, lowerYellow, upperYellow)
 maskGreen = cv.inRange(hsv, lowerGreen, upperGreen)
 ```
 This results in a black and white binary image identifying your object as white and everything not the color of your object as black. The below image only represents one object being detected. 
-![masked img](https://github.com/pittxprojects/CV/blob/master/images/img%203.PNG)
+![masked img](https://github.com/katelyn98/MachineLearning-ComputerVision/blob/master/PythonML/img%203.PNG)
