@@ -4,4 +4,5 @@
 
 _The PythonML Folder in this repository right now houses source code from my research project with Swanson School of Engineering at the University of Pittsburgh. Here are some pictures from installation and testing:
 
+![regular img](https://github.com/katelyn98/MachineLearning-ComputerVision/blob/master/PythonML/Image from iOS.jpg)
 
