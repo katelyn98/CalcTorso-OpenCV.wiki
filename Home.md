@@ -6,4 +6,4 @@ _The PythonML Folder in this repository right now houses source code from my res
 
 ![regular img](https://github.com/katelyn98/MachineLearning-ComputerVision/blob/master/PythonML/Image%20from%20iOS.jpg)
 
-![regular img](https://github.com/katelyn98/MachineLearning-ComputerVision/blob/master/PythonML/Image%20from%20iOS.jpg)
+![regular img](https://github.com/katelyn98/MachineLearning-ComputerVision/blob/master/PythonML/Image%20from%20iOS%20(1).jpg)
